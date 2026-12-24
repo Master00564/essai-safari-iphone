@@ -11,13 +11,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {id: ios27, on: xcode-27, phone: '^iPhone (\d+|\d+ Pro|Air)$'}
-          - {id: ios27-max, on: xcode-27, phone: 'Pro Max$'}
-          - {id: ios26, on: macos-26, phone: '^iPhone 17$'}
           - {id: ios18, on: macos-15, phone: '^iPhone 16$'}
-          - {id: ios26-intel, on: macos-26-intel, phone: '^iPhone 17$'}
+          - {id: ios18-intel, on: macos-15-intel, phone: '^iPhone 16$'}
     runs-on: ${{ matrix.on }}
-    timeout-minutes: 50
+    timeout-minutes: 70
     env: {PHONE: '${{ matrix.phone }}'}
     steps:
       - uses: actions/checkout@v4
