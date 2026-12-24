@@ -12,6 +12,7 @@ jobs:
       matrix:
         include:
           - {id: ios18, on: macos-15, phone: '^iPhone 16$', ios: 'iOS-18'}
+          - {id: ios18-intel, on: macos-15-intel, phone: '^iPhone 16$', ios: 'iOS-18'}
     runs-on: ${{ matrix.on }}
     timeout-minutes: 70
     env: {PHONE: '${{ matrix.phone }}', IOS: '${{ matrix.ios }}'}
