@@ -11,11 +11,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {id: ios18, on: macos-15, phone: '^iPhone 16$'}
-          - {id: ios18-intel, on: macos-15-intel, phone: '^iPhone 16$'}
+          - {id: ios18, on: macos-15, phone: '^iPhone 16$', ios: 'iOS-18'}
     runs-on: ${{ matrix.on }}
     timeout-minutes: 70
-    env: {PHONE: '${{ matrix.phone }}'}
+    env: {PHONE: '${{ matrix.phone }}', IOS: '${{ matrix.ios }}'}
     steps:
       - uses: actions/checkout@v4
       - name: Phone, page and robot ready
@@ -26,7 +25,7 @@ jobs:
           ID=$(xcrun simctl list devices available -j | python3 -c "
           import json, os, re, sys
           d = json.load(sys.stdin)['devices']; v = lambda k: [int(x) for x in re.findall(r'\d+', k.split('iOS')[-1])]
-          L = [(k, x) for k in sorted((k for k in d if 'iOS' in k), key=v) for x in d[k] if x['name'].startswith('iPhone')]
+          L = [(k, x) for k in sorted((k for k in d if os.environ['IOS'] in k), key=v) for x in d[k] if x['name'].startswith('iPhone')]
           b = [e for e in L if re.search(os.environ['PHONE'], e[1]['name'])][::-1] or [L[-1]]
           print(b[0][1]['udid']); print(b[0][0].split('.')[-1], b[0][1]['name'], '| all:', ', '.join(sorted({k.split('.')[-1] + ' ' + x['name'] for k, x in L})), file=sys.stderr)" 2>> /tmp/photos/phone.txt)
           echo "ID=$ID" >> $GITHUB_ENV; cat /tmp/photos/phone.txt
