@@ -1,0 +1,6 @@
+Xcode 26.6
+Build version 17F113
+iOS-26-5 iPhone 17 | all: iOS-26-2 iPhone 16e, iOS-26-2 iPhone 17, iOS-26-2 iPhone 17 Pro, iOS-26-2 iPhone 17 Pro Max, iOS-26-2 iPhone Air, iOS-26-4 iPhone 17, iOS-26-4 iPhone 17 Pro, iOS-26-4 iPhone 17 Pro Max, iOS-26-4 iPhone 17e, iOS-26-4 iPhone Air, iOS-26-5 iPhone 17, iOS-26-5 iPhone 17 Pro, iOS-26-5 iPhone 17 Pro Max, iOS-26-5 iPhone 17e, iOS-26-5 iPhone Air
+real	8m49.068s
+user	0m1.272s
+sys	0m1.183s
