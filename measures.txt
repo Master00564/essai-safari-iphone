@@ -1,0 +1,158 @@
+1798138368.8 UPRIGHT a | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138452.8 UPRIGHT a | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138458.5 UPRIGHT a | inner 393x659 seen 659 screen 393 | scroll 0 taps 1 at 196,196 play | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138582.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 0 taps 1 at 196,196 play | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138584.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 0 taps 2 at 426,196 play | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138588.6 FULL a | inner 852x393 seen 393 screen 393 | scroll 0 taps 3 at 426,118 play | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138593.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 0 taps 4 at 170,314 play | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138598.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 0 taps 5 at 766,338 play | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138603.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 0 taps 6 at 426,381 play | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138607.9 FULL a | inner 852x393 seen 393 screen 393 | scroll 0 taps 7 at 766,47 play | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138614.6 FULL a | inner 852x380 seen 380 screen 393 | scroll 13 taps 7 at 766,47 play | vh 393 dvh 380 svh 343 lvh 393 | play 0..380 safe 0 59 21 59
+1798138614.6 BARS a | inner 852x351 seen 351 screen 393 | scroll 42 taps 7 at 766,47 play | vh 393 dvh 351 svh 343 lvh 393 | play 0..351 safe 0 59 21 59
+1798138614.8 BARS a | inner 852x344 seen 344 screen 393 | scroll 49 taps 7 at 766,47 play | vh 393 dvh 344 svh 343 lvh 393 | play 0..344 safe 0 59 21 59
+1798138614.8 BARS a | inner 852x343 seen 343 screen 393 | scroll 50 taps 7 at 766,47 play | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138618.8 BARS a | inner 852x343 seen 343 screen 393 | scroll 0 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138625.8 BARS a | inner 852x351 seen 351 screen 393 | scroll 2 taps 0 at 426,284 veil | vh 393 dvh 351 svh 343 lvh 393 | play 0..351 safe 0 59 21 59
+1798138625.9 FULL a | inner 852x390 seen 390 screen 393 | scroll 89 taps 0 at 426,284 veil | vh 393 dvh 390 svh 343 lvh 393 | play 0..390 safe 0 59 21 59
+1798138626.1 BARS a | inner 852x368 seen 368 screen 393 | scroll 49 taps 0 at 426,284 veil | vh 393 dvh 368 svh 343 lvh 393 | play 0..368 safe 0 59 21 59
+1798138626.6 FULL a | inner 852x376 seen 376 screen 393 | scroll 66 taps 0 at 426,284 veil | vh 393 dvh 376 svh 343 lvh 393 | play 0..376 safe 0 59 21 59
+1798138626.6 FULL a | inner 852x381 seen 381 screen 393 | scroll 61 taps 0 at 426,284 veil | vh 393 dvh 381 svh 343 lvh 393 | play 0..381 safe 0 59 21 59
+1798138626.7 FULL a | inner 852x392 seen 392 screen 393 | scroll 151 taps 0 at 426,284 veil | vh 393 dvh 392 svh 343 lvh 393 | play 0..392 safe 0 59 21 59
+1798138626.7 FULL a | inner 852x393 seen 393 screen 393 | scroll 179 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138626.7 FULL a | inner 852x393 seen 393 screen 393 | scroll 201 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 214 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 218 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 223 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 225 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.2 FULL a | inner 852x393 seen 393 screen 393 | scroll 234 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.2 FULL a | inner 852x393 seen 393 screen 393 | scroll 239 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.2 FULL a | inner 852x393 seen 393 screen 393 | scroll 245 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 248 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 253 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 254 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 256 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 264 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 265 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.6 FULL a | inner 852x393 seen 393 screen 393 | scroll 275 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.7 FULL a | inner 852x393 seen 393 screen 393 | scroll 189 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 276 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 278 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138627.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 280 taps 0 at 426,284 veil | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138628.1 FULL a | inner 852x393 seen 393 screen 393 | scroll 280 taps 1 at 426,334 play | vh 393 dvh 393 svh 343 lvh 393 | play 0..393 safe 0 59 21 59
+1798138631.4 BARS s | inner 852x343 seen 343 screen 393 | scroll 0 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138631.8 BARS s | inner 852x343 seen 343 screen 393 | scroll 50 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138632.6 BARS s | inner 852x343 seen 343 screen 393 | scroll 140 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138633.0 BARS s | inner 852x343 seen 343 screen 393 | scroll 60 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138633.9 BARS s | inner 852x343 seen 343 screen 393 | scroll 140 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138634.9 BARS s | inner 852x343 seen 343 screen 393 | scroll 60 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138635.8 BARS s | inner 852x343 seen 343 screen 393 | scroll 140 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138636.2 UPRIGHT s | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138637.9 UPRIGHT s | inner 393x659 seen 659 screen 393 | scroll 140 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138641.4 UPRIGHT f | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138647.0 BARS f | inner 852x343 seen 343 screen 393 | scroll 0 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138651.4 BARS f | inner 852x343 seen 343 screen 393 | scroll 0 taps 0 at  | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138656.4 BARS f | inner 852x343 seen 343 screen 393 | scroll 0 taps 0 at 426,284 veil | vh 393 dvh 343 svh 343 lvh 393 | play 0..343 safe 0 59 21 59
+1798138659.9 UPRIGHT f | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at 426,284 veil | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138767.2 UPRIGHT a | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138779.2 UPRIGHT a | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138782.7 UPRIGHT a | inner 393x659 seen 659 screen 393 | scroll 0 taps 1 at 196,196 play | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138785.9 BARS a | inner 852x310 seen 310 screen 393 | scroll 0 taps 1 at 196,196 play | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138792.3 BARS a | inner 852x310 seen 310 screen 393 | scroll 0 taps 1 at 426,113 veil | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138796.8 BARS a | inner 852x310 seen 310 screen 393 | scroll 0 taps 1 at 426,35 veil | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138798.6 BARS a | inner 852x302 seen 310 screen 393 | scroll 0 taps 1 at 426,35 veil | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138798.6 BARS a | inner 852x249 seen 294 screen 393 | scroll 0 taps 1 at 426,35 veil | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138799.3 BARS a | inner 852x249 seen 249 screen 393 | scroll 0 taps 1 at 426,35 veil | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138799.5 BARS a | inner 852x302 seen 302 screen 393 | scroll 0 taps 1 at 426,35 veil | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138801.3 BARS a | inner 852x310 seen 310 screen 393 | scroll 0 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138804.5 BARS a | inner 852x323 seen 323 screen 393 | scroll 3 taps 0 at 170,231 veil | vh 393 dvh 323 svh 310 lvh 393 | play 0..323 safe 0 59 21 59
+1798138804.5 BARS a | inner 852x362 seen 362 screen 393 | scroll 0 taps 0 at 170,231 veil | vh 393 dvh 362 svh 310 lvh 393 | play 0..362 safe 0 59 21 59
+1798138805.8 FULL a | inner 852x381 seen 381 screen 393 | scroll 90 taps 0 at 170,231 veil | vh 393 dvh 381 svh 310 lvh 393 | play 0..381 safe 0 59 21 59
+1798138805.8 FULL a | inner 852x386 seen 386 screen 393 | scroll 107 taps 0 at 170,231 veil | vh 393 dvh 386 svh 310 lvh 393 | play 0..386 safe 0 59 21 59
+1798138805.9 FULL a | inner 852x393 seen 393 screen 393 | scroll 135 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138806.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 183 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138806.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 224 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 238 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.2 FULL a | inner 852x393 seen 393 screen 393 | scroll 216 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 270 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 279 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 298 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 312 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 322 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 323 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 325 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 328 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 330 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 331 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 333 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 335 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.6 FULL a | inner 852x393 seen 393 screen 393 | scroll 336 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138807.7 FULL a | inner 852x393 seen 393 screen 393 | scroll 336 taps 1 at 766,338 play | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138808.2 FULL a | inner 852x393 seen 393 screen 393 | scroll 260 taps 0 at 170,231 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138812.2 FULL a | inner 852x393 seen 393 screen 393 | scroll 336 taps 2 at 426,381 play | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138816.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 336 taps 3 at 766,47 play | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138821.6 BARS a | inner 852x372 seen 372 screen 393 | scroll 357 taps 3 at 766,47 play | vh 393 dvh 372 svh 310 lvh 393 | play 0..372 safe 0 59 21 59
+1798138821.9 BARS a | inner 852x312 seen 312 screen 393 | scroll 417 taps 3 at 766,47 play | vh 393 dvh 312 svh 310 lvh 393 | play 0..312 safe 0 59 21 59
+1798138821.9 BARS a | inner 852x311 seen 311 screen 393 | scroll 418 taps 3 at 766,47 play | vh 393 dvh 311 svh 310 lvh 393 | play 0..311 safe 0 59 21 59
+1798138822.0 BARS a | inner 852x310 seen 310 screen 393 | scroll 419 taps 3 at 766,47 play | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138824.7 BARS a | inner 852x310 seen 310 screen 393 | scroll 0 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138831.8 BARS a | inner 852x318 seen 318 screen 393 | scroll 1 taps 0 at 426,251 veil | vh 393 dvh 318 svh 310 lvh 393 | play 0..318 safe 0 59 21 59
+1798138833.6 FULL a | inner 852x393 seen 393 screen 393 | scroll 98 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138833.7 BARS a | inner 852x352 seen 352 screen 393 | scroll 4 taps 0 at 426,251 veil | vh 393 dvh 352 svh 310 lvh 393 | play 0..352 safe 0 59 21 59
+1798138834.3 FULL a | inner 852x393 seen 393 screen 393 | scroll 18 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138834.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 52 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138834.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 129 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138834.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 161 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138834.6 FULL a | inner 852x393 seen 393 screen 393 | scroll 183 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138834.6 FULL a | inner 852x393 seen 393 screen 393 | scroll 220 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138834.6 FULL a | inner 852x393 seen 393 screen 393 | scroll 228 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138834.6 FULL a | inner 852x393 seen 393 screen 393 | scroll 233 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138834.9 FULL a | inner 852x393 seen 393 screen 393 | scroll 235 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138834.9 FULL a | inner 852x393 seen 393 screen 393 | scroll 239 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 241 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 245 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 117 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 247 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 249 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 251 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.5 FULL a | inner 852x393 seen 393 screen 393 | scroll 253 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.7 FULL a | inner 852x393 seen 393 screen 393 | scroll 254 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.7 FULL a | inner 852x393 seen 393 screen 393 | scroll 256 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 258 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.9 FULL a | inner 852x393 seen 393 screen 393 | scroll 261 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.9 FULL a | inner 852x393 seen 393 screen 393 | scroll 266 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.9 FULL a | inner 852x393 seen 393 screen 393 | scroll 271 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.9 FULL a | inner 852x393 seen 393 screen 393 | scroll 272 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138835.9 FULL a | inner 852x393 seen 393 screen 393 | scroll 273 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 276 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 277 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 278 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.2 FULL a | inner 852x393 seen 393 screen 393 | scroll 279 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.2 FULL a | inner 852x393 seen 393 screen 393 | scroll 280 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.2 FULL a | inner 852x393 seen 393 screen 393 | scroll 281 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.4 FULL a | inner 852x393 seen 393 screen 393 | scroll 282 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.6 FULL a | inner 852x393 seen 393 screen 393 | scroll 283 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.7 FULL a | inner 852x393 seen 393 screen 393 | scroll 285 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.7 FULL a | inner 852x393 seen 393 screen 393 | scroll 286 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.7 FULL a | inner 852x393 seen 393 screen 393 | scroll 287 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 289 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 290 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 291 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 292 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 294 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138836.8 FULL a | inner 852x393 seen 393 screen 393 | scroll 299 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138837.0 FULL a | inner 852x393 seen 393 screen 393 | scroll 274 taps 0 at 426,251 veil | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138837.1 FULL a | inner 852x393 seen 393 screen 393 | scroll 299 taps 1 at 426,333 play | vh 393 dvh 393 svh 310 lvh 393 | play 0..393 safe 0 59 21 59
+1798138839.6 BARS s | inner 852x310 seen 310 screen 393 | scroll 0 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138840.1 BARS s | inner 852x310 seen 310 screen 393 | scroll 140 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138840.9 BARS s | inner 852x310 seen 310 screen 393 | scroll 60 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138841.9 BARS s | inner 852x310 seen 310 screen 393 | scroll 140 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138842.7 BARS s | inner 852x310 seen 310 screen 393 | scroll 60 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138843.6 BARS s | inner 852x310 seen 310 screen 393 | scroll 140 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138843.8 UPRIGHT s | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138847.6 UPRIGHT f | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138853.4 BARS f | inner 852x310 seen 310 screen 393 | scroll 0 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138857.7 BARS f | inner 852x310 seen 310 screen 393 | scroll 0 taps 0 at  | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138862.1 BARS f | inner 852x310 seen 310 screen 393 | scroll 0 taps 0 at 426,251 veil | vh 393 dvh 310 svh 310 lvh 393 | play 0..310 safe 0 59 21 59
+1798138865.3 UPRIGHT f | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at 426,251 veil | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
+1798138893.1 UPRIGHT f | inner 393x659 seen 659 screen 393 | scroll 0 taps 0 at  | vh 741 dvh 659 svh 659 lvh 741 | play 0..659 safe 0 0 0 0
