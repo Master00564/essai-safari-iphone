@@ -1,0 +1,50 @@
+name: trial
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  safari:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {id: ios26, on: macos-26, phone: "iPhone 17"}
+          - {id: ios26-max, on: macos-26, phone: "iPhone 17 Pro Max"}
+          - {id: ios18, on: macos-15, phone: "iPhone 16"}
+          - {id: ios27, on: xcode-27, phone: "iPhone"}
+          - {id: ios26-intel, on: macos-26-intel, phone: "iPhone 17"}
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 50
+    env: {PHONE: "${{ matrix.phone }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Phone, page and robot ready
+        run: |
+          mkdir -p /tmp/photos; chmod 777 /tmp/photos
+          nohup python3 server.py > /tmp/server.log 2>&1 &
+          xcodebuild -version | tee /tmp/photos/phone.txt
+          ID=$(xcrun simctl list devices available -j | python3 -c "
+          import json, os, re, sys
+          d = json.load(sys.stdin)['devices']; v = lambda k: [int(x) for x in re.findall(r'\d+', k.split('iOS')[-1])]
+          L = [(k, x) for k in sorted((k for k in d if 'iOS' in k), key=v) for x in d[k] if x['name'].startswith('iPhone')]
+          L = [e for e in L if e[0] == L[-1][0]]; b = [e for e in L if e[1]['name'] == os.environ['PHONE']] or [L[0]]
+          print(b[0][1]['udid']); print(b[0][0].split('.')[-1], b[0][1]['name'], file=sys.stderr)" 2>> /tmp/photos/phone.txt)
+          echo "ID=$ID" >> $GITHUB_ENV; cat /tmp/photos/phone.txt
+          (time (xcrun simctl boot $ID; xcrun simctl bootstatus $ID -b)) > /tmp/boot.log 2>&1 &
+          B=$!
+          (curl -sfL --max-time 90 -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg) || brew install -q xcodegen
+          X=$(ls /tmp/xg/xcodegen/bin/xcodegen 2>/dev/null || which xcodegen); $X generate -q; ls
+          xcodebuild build-for-testing -quiet -project Trial.xcodeproj -scheme Trial -destination "id=$ID" -derivedDataPath /tmp/dd 2>&1 | tail -20
+          wait $B; tail -3 /tmp/boot.log | tee -a /tmp/photos/phone.txt
+      - name: The finger
+        run: |
+          xcrun simctl openurl $ID "http://localhost:8000/?v=a" || true; sleep 8; xcrun simctl io $ID screenshot /tmp/photos/00-opened.png || true
+          xcodebuild test-without-building -project Trial.xcodeproj -scheme Trial -destination "id=$ID" -derivedDataPath /tmp/dd -resultBundlePath /tmp/r.xcresult 2>&1 | grep -E "error|Test Case|passed|failed" | tail -30 | tee /tmp/photos/journal.txt
+      - name: The pictures come back
+        if: always()
+        run: |
+          cd /tmp/photos; ls *.png | wc -l; for f in *.png; do sips -Z 900 "$f" > /dev/null || true; done
+          git init -q -b r; git config user.name robot; git config user.email robot@localhost; git add -A; git commit -qm "Pictures and measures"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "r:refs/heads/resultat-${{ matrix.id }}"

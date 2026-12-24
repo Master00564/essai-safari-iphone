@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Test</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<style>
+*{box-sizing:border-box;margin:0}html,body{background:#1d1428;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#tall{height:300vh}
+#play{position:fixed;inset:0;touch-action:none;background:repeating-linear-gradient(45deg,#2b3f66 0 20px,#35507f 20px 40px);border:6px solid #ff3b3b}
+#play b{position:absolute;width:60px;height:60px;background:#4fd08a;border-radius:12px;font:700 13px system-ui;display:grid;place-content:center}
+#veil{position:fixed;inset:0;z-index:9;display:none;place-content:center;text-align:center;color:#fff;font:800 24px system-ui;background:#1d1428cc;touch-action:pan-y}
+#veil.on{display:grid}
+#say{position:fixed;left:70px;top:70px;z-index:10;font:600 13px/1.35 ui-monospace,monospace;color:#fff;background:#000c;padding:6px;pointer-events:none;white-space:pre}
+.m{position:fixed;left:0;top:0;width:1px;visibility:hidden}
+</style></head><body><div id="tall"></div>
+<div id="play"><b style="left:8px;top:8px">TL</b><b style="right:8px;top:8px">TR</b><b style="left:8px;bottom:8px">BL</b><b style="right:8px;bottom:8px">BR</b></div>
+<div id="veil">Slide up</div><div id="say"></div>
+<div class="m" id="vh" style="height:100vh"></div><div class="m" id="dvh" style="height:100dvh"></div><div class="m" id="svh" style="height:100svh"></div><div class="m" id="lvh" style="height:100lvh"></div>
+<div class="m" id="safe" style="padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)"></div>
+<script>
+const $=i=>document.getElementById(i),mode=new URLSearchParams(location.search).get("v")||"a";let taps=0,last="";
+function look(){const w=visualViewport,short=Math.min(screen.width,screen.height),wide=innerWidth>innerHeight,seen=Math.round(w.height+w.offsetTop);
+const bars=wide&&seen<short-20;$("veil").classList.toggle("on",bars);
+const s=getComputedStyle($("safe")),r=$("play").getBoundingClientRect();
+const t=(wide?(bars?"BARS":"FULL"):"UPRIGHT")+" "+mode+"\ninner "+innerWidth+"x"+innerHeight+" seen "+seen+" screen "+short+"\nscroll "+Math.round(scrollY)+" taps "+taps+"\nvh "+$("vh").offsetHeight+" dvh "+$("dvh").offsetHeight+" svh "+$("svh").offsetHeight+" lvh "+$("lvh").offsetHeight+"\nplay "+Math.round(r.top)+".."+Math.round(r.bottom)+" safe "+[s.paddingTop,s.paddingRight,s.paddingBottom,s.paddingLeft].map(parseFloat).join(" ");
+$("say").textContent=t;if(t!==last){last=t;fetch("/m?"+encodeURIComponent(t.replace(/\n/g," | "))).catch(()=>{})}}
+$("play").addEventListener("pointerdown",()=>{taps++;look()});
+for(const e of["resize","scroll","orientationchange"])addEventListener(e,look,{passive:true});visualViewport.addEventListener("resize",look);visualViewport.addEventListener("scroll",look);
+if(mode==="s")setInterval(()=>{if(innerWidth>innerHeight)scrollTo(0,scrollY>100?60:140)},900);
+setInterval(look,250);look();
+</script></body></html>

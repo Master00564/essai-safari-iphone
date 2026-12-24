@@ -1,0 +1,8 @@
+name: Trial
+options: {bundleIdPrefix: org.example.trial}
+settings: {GENERATE_INFOPLIST_FILE: YES, CODE_SIGN_IDENTITY: "-", CODE_SIGNING_REQUIRED: NO, SWIFT_VERSION: "5.0"}
+targets:
+  App: {type: application, platform: iOS, deploymentTarget: "17.0", sources: [App]}
+  Tests: {type: bundle.ui-testing, platform: iOS, deploymentTarget: "17.0", sources: [Tests], dependencies: [{target: App}], settings: {TEST_TARGET_NAME: App}}
+schemes:
+  Trial: {build: {targets: {App: all, Tests: [test]}}, test: {targets: [Tests]}}
