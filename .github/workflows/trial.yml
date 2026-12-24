@@ -11,7 +11,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {id: ios27, on: xcode-27, phone: '^iPhone \d+( Pro)?$'}
+          - {id: ios27, on: xcode-27, phone: '^iPhone (\d+|\d+ Pro|Air)$'}
           - {id: ios27-max, on: xcode-27, phone: 'Pro Max$'}
           - {id: ios26, on: macos-26, phone: '^iPhone 17$'}
           - {id: ios18, on: macos-15, phone: '^iPhone 16$'}
@@ -30,8 +30,8 @@ jobs:
           import json, os, re, sys
           d = json.load(sys.stdin)['devices']; v = lambda k: [int(x) for x in re.findall(r'\d+', k.split('iOS')[-1])]
           L = [(k, x) for k in sorted((k for k in d if 'iOS' in k), key=v) for x in d[k] if x['name'].startswith('iPhone')]
-          L = [e for e in L if e[0] == L[-1][0]]; b = [e for e in L if re.search(os.environ['PHONE'], e[1]['name'])] or [L[0]]
-          print(b[0][1]['udid']); print(b[0][0].split('.')[-1], b[0][1]['name'], file=sys.stderr)" 2>> /tmp/photos/phone.txt)
+          b = [e for e in L if re.search(os.environ['PHONE'], e[1]['name'])][::-1] or [L[-1]]
+          print(b[0][1]['udid']); print(b[0][0].split('.')[-1], b[0][1]['name'], '| all:', ', '.join(sorted({k.split('.')[-1] + ' ' + x['name'] for k, x in L})), file=sys.stderr)" 2>> /tmp/photos/phone.txt)
           echo "ID=$ID" >> $GITHUB_ENV; cat /tmp/photos/phone.txt
           (time (xcrun simctl boot $ID; xcrun simctl bootstatus $ID -b)) > /tmp/boot.log 2>&1 &
           B=$!
