@@ -1,0 +1,8 @@
+Test Case '-[Tests.T testOneTab]' started.
+/Users/runner/work/essai-safari-iphone/essai-safari-iphone/Tests/T.swift:12: error: -[Tests.T testOneTab] : Failed to get screenshot: Timed out while requesting screenshot.
+Test Case '-[Tests.T testOneTab]' failed (54.181 seconds).
+Test Suite 'T' failed at 2026-12-24 15:41:44.297.
+Test Suite 'Tests.xctest' failed at 2026-12-24 15:41:44.298.
+Test Suite 'Selected tests' failed at 2026-12-24 15:41:44.299.
+Test Case '-[Tests.T testTwoTabs]' started.
+Test Case '-[Tests.T testTwoTabs]' passed (113.023 seconds).
