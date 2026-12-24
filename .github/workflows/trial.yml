@@ -44,9 +44,9 @@ jobs:
           T="xcodebuild test-without-building -project Trial.xcodeproj -scheme Trial -destination id=$ID -derivedDataPath /tmp/dd"
           xcrun simctl openurl $ID "http://localhost:8000/?v=a" || true; sleep 25; xcrun simctl io $ID screenshot /tmp/photos/00-opened.png || true
           timeout() { perl -e 'alarm shift; exec @ARGV' "$@"; }
-          timeout 700 $T -only-testing:Tests/T/testSlide 2>&1 | grep -E "error:|Test Case|failed" | tail -20 | tee /tmp/photos/journal.txt || true
-          xcrun simctl openurl $ID "http://localhost:8000/?v=s" || true; sleep 10
-          timeout 300 $T -only-testing:Tests/T/testScrollByItself 2>&1 | grep -E "error:|Test Case|failed" | tail -20 | tee -a /tmp/photos/journal.txt || true
+          timeout 700 $T -only-testing:Tests/T/testOneTab 2>&1 | grep -E "error:|Test Case|failed" | tail -20 | tee /tmp/photos/journal.txt || true
+          rm -f /tmp/photos/want.txt; xcrun simctl openurl $ID "http://localhost:8000/?n=100&v=a" || true; sleep 10
+          timeout 700 $T -only-testing:Tests/T/testTwoTabs 2>&1 | grep -E "error:|Test Case|failed" | tail -20 | tee -a /tmp/photos/journal.txt || true
       - name: The pictures come back
         if: always()
         run: |

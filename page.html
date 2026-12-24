@@ -3,6 +3,7 @@
 <style>
 *{box-sizing:border-box;margin:0}html,body{background:#1d1428;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 #tall{height:300vh}
+html.f,html.f body{height:100%;overflow:hidden;overscroll-behavior:none;touch-action:none}html.f body{position:fixed;inset:0}html.f #tall{display:none}html.f #veil{touch-action:none}
 #play{position:fixed;inset:0;touch-action:none;background:repeating-linear-gradient(45deg,#2b3f66 0 20px,#35507f 20px 40px);border:6px solid #ff3b3b}
 #play b{position:absolute;width:60px;height:60px;background:#4fd08a;border-radius:12px;font:700 13px system-ui;display:grid;place-content:center}
 #veil{position:fixed;inset:0;z-index:9;display:none;place-content:center;text-align:center;color:#fff;font:800 24px system-ui;background:#1d1428cc;touch-action:pan-y}
@@ -15,7 +16,7 @@
 <div class="m" id="vh" style="height:100vh"></div><div class="m" id="dvh" style="height:100dvh"></div><div class="m" id="svh" style="height:100svh"></div><div class="m" id="lvh" style="height:100lvh"></div>
 <div class="m" id="safe" style="padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)"></div>
 <script>
-const $=i=>document.getElementById(i),mode=new URLSearchParams(location.search).get("v")||"a";let taps=0,last="";
+const $=i=>document.getElementById(i),mode=new URLSearchParams(location.search).get("v")||"a";document.documentElement.classList.toggle("f",mode==="f");let taps=0,last="";
 function look(){const w=visualViewport,short=Math.min(screen.width,screen.height),wide=innerWidth>innerHeight,seen=Math.round(w.height+w.offsetTop);
 const bars=wide&&seen<short-20;$("veil").classList.toggle("on",bars);
 const s=getComputedStyle($("safe")),r=$("play").getBoundingClientRect();
@@ -26,4 +27,5 @@ $("play").addEventListener("pointerdown",()=>{taps++;look()});
 for(const e of["resize","scroll","orientationchange"])addEventListener(e,look,{passive:true});visualViewport.addEventListener("resize",look);visualViewport.addEventListener("scroll",look);
 if(mode==="s")setInterval(()=>{if(innerWidth>innerHeight)scrollTo(0,scrollY>100?60:140)},900);
 setInterval(look,250);look();
+setInterval(()=>fetch("/want").then(r=>r.text()).then(t=>{t=t.trim();if(t&&t.split(" ")[0]!==(new URLSearchParams(location.search).get("n")||"0"))location.replace("/?n="+t.split(" ")[0]+"&v="+t.split(" ")[1])}).catch(()=>{}),400);
 </script></body></html>

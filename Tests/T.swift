@@ -13,33 +13,39 @@ final class T: XCTestCase {
     let line = String(format: "%.1f %@ | board %@\n", Date().timeIntervalSince1970, n, "\(s.frame)"), u = URL(fileURLWithPath: "/tmp/photos/steps.txt")
     if let h = try? FileHandle(forWritingTo: u) { h.seekToEndOfFile(); h.write(line.data(using: .utf8)!); h.closeFile() } else { try? line.write(to: u, atomically: true, encoding: .utf8) }
   }
-  /// `x`, `y`: from 0 to 1 of the screen as one holds it. If the home screen stays upright while the phone is sideways, turned.
+  /// `x`, `y`: from 0 to 1 of the screen as one holds it. The home screen stays upright, but takes the points of a phone held
+  /// sideways as they are.
   func at(_ x: CGFloat, _ y: CGFloat) -> XCUICoordinate {
-    let f = s.frame, wide = f.width > f.height
-    let p = turned && !wide ? CGVector(dx: 1 - y, dy: x) : CGVector(dx: x, dy: y)
-    return s.coordinate(withNormalizedOffset: p)
+    let f = s.frame, a = min(f.width, f.height), b = max(f.width, f.height)
+    return s.coordinate(withNormalizedOffset: .zero).withOffset(turned ? CGVector(dx: x * b, dy: y * a) : CGVector(dx: x * a, dy: y * b))
   }
-  func slide(_ a: CGFloat, _ b: CGFloat, _ x: CGFloat = 0.5) { at(x, a).press(forDuration: 0.03, thenDragTo: at(x, b)) }
-  func hold(_ o: UIDeviceOrientation) { XCUIDevice.shared.orientation = o; turned = o != .portrait; sleep(4) }
+  func slide(_ a: CGFloat, _ b: CGFloat, _ x: CGFloat = 0.5) { at(x, a).press(forDuration: 0.03, thenDragTo: at(x, b)); sleep(2) }
+  func tap(_ x: CGFloat, _ y: CGFloat) { at(x, y).tap(); sleep(2) }
+  func hold(_ o: UIDeviceOrientation) { XCUIDevice.shared.orientation = o; turned = o != .portrait; sleep(3) }
+  /// The page goes to another form of itself, in the same tab. `a`: it can scroll. `f`: it is fixed. `s`: it scrolls by itself.
+  var n = 0
+  func want(_ v: String) { n += 1; try? "\(n) \(v)".write(to: URL(fileURLWithPath: "/tmp/photos/want.txt"), atomically: true, encoding: .utf8); sleep(4) }
 
-  func testSlide() {
-    photo("upright"); at(0.5, 0.3).tap(); sleep(2); photo("upright-tap")
-    hold(.landscapeLeft); photo("sideways")
-    at(0.5, 0.5).tap(); sleep(1); photo("tap-veil")
-    slide(0.75, 0.25); sleep(2); photo("slid-up")
-    slide(0.75, 0.25); sleep(2); photo("slid-up-again")
-    at(0.5, 0.55).tap(); sleep(1); photo("tap-middle")
-    slide(0.3, 0.8); sleep(2); photo("slid-down-on-the-game")
-    slide(0.8, 0.3, 0.2); sleep(2); photo("joystick-up")
-    at(0.9, 0.86).tap(); sleep(2); photo("tap-bottom-right")
-    at(0.5, 0.985).tap(); sleep(2); photo("tap-bottom-edge")
-    at(0.9, 0.12).tap(); sleep(2); photo("tap-top-right")
-    at(0.5, 0.015).tap(); sleep(2); photo("tap-top-edge")
-    slide(0.75, 0.25); sleep(2); photo("slid-up-after-edges")
-    hold(.portrait); photo("upright-again")
-    hold(.landscapeRight); photo("sideways-again")
+  func all(_ p: String) {
+    want("a"); photo(p + "scroll-upright"); tap(0.5, 0.3)
+    hold(.landscapeLeft); photo(p + "scroll-turned")
+    tap(0.5, 0.5); photo(p + "tap-middle")
+    slide(0.3, 0.8); photo(p + "finger-down-on-the-game")
+    slide(0.8, 0.3, 0.2); photo(p + "finger-up-on-the-game")
+    tap(0.9, 0.86); photo(p + "tap-bottom-right")
+    tap(0.5, 0.97); photo(p + "tap-bottom-edge")
+    tap(0.9, 0.12); photo(p + "tap-top-right")
+    tap(0.5, 0.02); photo(p + "tap-top-edge")
+    want("a"); photo(p + "scroll-loaded-sideways")
+    slide(0.85, 0.45); photo(p + "then-slid-up")
+    slide(0.85, 0.45); photo(p + "then-slid-up-again")
+    want("s"); photo(p + "scrolls-by-itself-sideways")
+    hold(.portrait); want("f"); photo(p + "fixed-upright")
+    hold(.landscapeRight); photo(p + "fixed-turned")
+    want("f"); photo(p + "fixed-loaded-sideways")
+    slide(0.85, 0.45); photo(p + "fixed-then-slid-up")
+    hold(.portrait)
   }
-  func testScrollByItself() {
-    k = 50; photo("by-itself-upright"); hold(.landscapeLeft); sleep(3); photo("by-itself-sideways"); hold(.portrait)
-  }
+  func testOneTab() { all("one-") }
+  func testTwoTabs() { k = 50; n = 100; all("two-") }
 }
