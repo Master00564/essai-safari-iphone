@@ -19,8 +19,9 @@ const $=i=>document.getElementById(i),mode=new URLSearchParams(location.search).
 function look(){const w=visualViewport,short=Math.min(screen.width,screen.height),wide=innerWidth>innerHeight,seen=Math.round(w.height+w.offsetTop);
 const bars=wide&&seen<short-20;$("veil").classList.toggle("on",bars);
 const s=getComputedStyle($("safe")),r=$("play").getBoundingClientRect();
-const t=(wide?(bars?"BARS":"FULL"):"UPRIGHT")+" "+mode+"\ninner "+innerWidth+"x"+innerHeight+" seen "+seen+" screen "+short+"\nscroll "+Math.round(scrollY)+" taps "+taps+"\nvh "+$("vh").offsetHeight+" dvh "+$("dvh").offsetHeight+" svh "+$("svh").offsetHeight+" lvh "+$("lvh").offsetHeight+"\nplay "+Math.round(r.top)+".."+Math.round(r.bottom)+" safe "+[s.paddingTop,s.paddingRight,s.paddingBottom,s.paddingLeft].map(parseFloat).join(" ");
+const t=(wide?(bars?"BARS":"FULL"):"UPRIGHT")+" "+mode+"\ninner "+innerWidth+"x"+innerHeight+" seen "+seen+" screen "+short+"\nscroll "+Math.round(scrollY)+" taps "+taps+" at "+where+"\nvh "+$("vh").offsetHeight+" dvh "+$("dvh").offsetHeight+" svh "+$("svh").offsetHeight+" lvh "+$("lvh").offsetHeight+"\nplay "+Math.round(r.top)+".."+Math.round(r.bottom)+" safe "+[s.paddingTop,s.paddingRight,s.paddingBottom,s.paddingLeft].map(parseFloat).join(" ");
 $("say").textContent=t;if(t!==last){last=t;fetch("/m?"+encodeURIComponent(t.replace(/\n/g," | "))).catch(()=>{})}}
+let where="";addEventListener("pointerdown",e=>{where=Math.round(e.clientX)+","+Math.round(e.clientY)+" "+e.target.id},true);
 $("play").addEventListener("pointerdown",()=>{taps++;look()});
 for(const e of["resize","scroll","orientationchange"])addEventListener(e,look,{passive:true});visualViewport.addEventListener("resize",look);visualViewport.addEventListener("scroll",look);
 if(mode==="s")setInterval(()=>{if(innerWidth>innerHeight)scrollTo(0,scrollY>100?60:140)},900);
